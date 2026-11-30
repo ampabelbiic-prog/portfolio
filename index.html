@@ -744,9 +744,9 @@
             </div>
           </div>
 
-          <button type="submit"
-            class="w-full py-3.5 rounded-2xl solid-blue text-white font-bold text-sm hover:brightness-105 transition flex items-center justify-center gap-2">
-            <span>Confirm Strategy Call Request</span>
+          <button type="submit" id="bookingSubmitBtn"
+            class="w-full py-3.5 rounded-2xl solid-blue text-white font-bold text-sm hover:brightness-105 transition flex items-center justify-center gap-2 disabled:opacity-60 disabled:cursor-not-allowed">
+            <span id="bookingSubmitLabel">Confirm Strategy Call Request</span>
             <i data-lucide="arrow-right" class="w-4 h-4"></i>
           </button>
         </form>
@@ -1235,20 +1235,62 @@
       modal.classList.remove("flex");
     }
 
-    function submitStrategyBooking(e) {
+    // Paste your deployed Google Apps Script Web App URL (.../exec) below
+    const GOOGLE_SCRIPT_URL = "";
+
+    async function submitStrategyBooking(e) {
       e.preventDefault();
+      const form = e.target;
+      const submitBtn = document.getElementById("bookingSubmitBtn");
+      const submitLabel = document.getElementById("bookingSubmitLabel");
+
       const name = document.getElementById("leadName").value.trim();
-      const site = document.getElementById("leadWebsite").value.trim();
+      const email = document.getElementById("leadEmail").value.trim();
+      const website = document.getElementById("leadWebsite").value.trim();
+      const goal = document.getElementById("leadGoal").value;
+      const budget = document.getElementById("leadBudget").value;
       const refNum = "GROW-" + Math.floor(1000 + Math.random() * 9000);
 
-      document.getElementById("confirmLeadName").textContent = name;
-      document.getElementById("confirmLeadSite").textContent = site;
-      document.getElementById("bookingRefId").textContent = refNum;
+      submitBtn.disabled = true;
+      submitLabel.textContent = "Submitting...";
 
-      document.getElementById("bookingFormStep").classList.add("hidden");
-      document.getElementById("bookingSuccessStep").classList.remove("hidden");
-      lucide.createIcons();
-      showToast("Strategy call request sent to A M Pabel!");
+      try {
+        if (GOOGLE_SCRIPT_URL) {
+          const payload = new URLSearchParams({
+            refId: refNum,
+            name,
+            email,
+            website,
+            goal,
+            budget,
+            source: window.location.href
+          });
+
+          const response = await fetch(GOOGLE_SCRIPT_URL, {
+            method: "POST",
+            body: payload
+          });
+
+          if (!response.ok) {
+            throw new Error("Failed to save response");
+          }
+        }
+
+        document.getElementById("confirmLeadName").textContent = name;
+        document.getElementById("confirmLeadSite").textContent = website;
+        document.getElementById("bookingRefId").textContent = refNum;
+
+        document.getElementById("bookingFormStep").classList.add("hidden");
+        document.getElementById("bookingSuccessStep").classList.remove("hidden");
+        form.reset();
+        lucide.createIcons();
+        showToast("Strategy call request sent to A M Pabel!");
+      } catch (err) {
+        showToast("Could not submit right now. Please try again.");
+      } finally {
+        submitBtn.disabled = false;
+        submitLabel.textContent = "Confirm Strategy Call Request";
+      }
     }
 
     function copyEmail() {
