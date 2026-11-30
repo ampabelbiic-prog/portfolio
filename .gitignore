@@ -1,0 +1,16 @@
+# OS files
+.DS_Store
+Thumbs.db
+
+# Vercel local artifacts
+.vercel
+
+# Editor / IDE
+.vscode/
+.idea/
+
+# Dependencies & logs (if added later)
+node_modules/
+npm-debug.log*
+.env
+.env.local

@@ -1,0 +1,1308 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>A M Pabel — Digital Marketing Strategist & Growth Architect | FramEmpire</title>
+  <meta name="description" content="A M Pabel — Digital Marketing Strategist & Growth Architect at FramEmpire. Full-funnel paid acquisition (Meta, Google, TikTok Ads), CRO, and server-side attribution." />
+
+  <!-- Open Graph / Social Preview -->
+  <meta property="og:type" content="website" />
+  <meta property="og:title" content="A M Pabel — Digital Marketing Strategist & Growth Architect | FramEmpire" />
+  <meta property="og:description" content="Scaling ambitious brands with data-backed performance marketing, creative hooks, and full-funnel CRO." />
+
+  <!-- Favicon -->
+  <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+
+  <!-- Google Fonts: Plus Jakarta Sans, Inter & JetBrains Mono -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@500;600;700&family=Plus+Jakarta+Sans:wght@600;700;800&display=swap" rel="stylesheet">
+
+  <!-- Tailwind CSS CDN -->
+  <script src="https://cdn.tailwindcss.com"></script>
+
+  <!-- Lucide Icons CDN -->
+  <script src="https://unpkg.com/lucide@latest"></script>
+
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          fontFamily: {
+            sans: ['Inter', '-apple-system', 'BlinkMacSystemFont', 'sans-serif'],
+            display: ['Plus Jakarta Sans', '-apple-system', 'sans-serif'],
+            mono: ['JetBrains Mono', 'monospace'],
+          },
+          colors: {
+            appleBg: '#F5F5F7',
+            inkPrimary: '#1D1D1F',
+            inkSecondary: '#6E6E73',
+            appleBlue: '#0071E3',
+            appleEmerald: '#10B981',
+            appleCoral: '#FF3B30',
+            appleIndigo: '#5856D6',
+          }
+        }
+      }
+    }
+  </script>
+
+  <style>
+    /* =========================================================
+       APPLE LIGHT-MODE LIQUID GLASS & SOLID COLOR SYSTEM
+    ========================================================== */
+    :root {
+      --bg-canvas: #F5F5F7;
+      --ink-primary: #1D1D1F;
+      --ink-secondary: #6E6E73;
+      --liquid-bg: rgba(255, 255, 255, 0.72);
+      --liquid-bg-strong: rgba(255, 255, 255, 0.88);
+      --hairline-border: rgba(0, 0, 0, 0.06);
+      --specular-top: rgba(255, 255, 255, 0.95);
+    }
+
+    body {
+      background-color: var(--bg-canvas);
+      color: var(--ink-primary);
+      overflow-x: hidden;
+    }
+
+    /* Soft Pastel Ambient Mesh Glows */
+    .mesh-sky {
+      background: radial-gradient(circle, rgba(224, 242, 254, 0.95) 0%, rgba(245, 245, 247, 0) 70%);
+    }
+    .mesh-emerald {
+      background: radial-gradient(circle, rgba(220, 252, 231, 0.85) 0%, rgba(245, 245, 247, 0) 70%);
+    }
+    .mesh-rose {
+      background: radial-gradient(circle, rgba(255, 228, 230, 0.85) 0%, rgba(245, 245, 247, 0) 70%);
+    }
+
+    /* Authentic Light Frosted Liquid Glass */
+    .liquid-glass {
+      background: var(--liquid-bg);
+      backdrop-filter: blur(24px) saturate(180%);
+      -webkit-backdrop-filter: blur(24px) saturate(180%);
+      border: 1px solid var(--hairline-border);
+      box-shadow:
+        inset 0 1px 0 0 var(--specular-top),
+        0 18px 40px -15px rgba(15, 23, 42, 0.08);
+    }
+
+    .liquid-glass-strong {
+      background: var(--liquid-bg-strong);
+      backdrop-filter: blur(32px) saturate(200%);
+      -webkit-backdrop-filter: blur(32px) saturate(200%);
+      border: 1px solid rgba(0, 0, 0, 0.08);
+      box-shadow:
+        inset 0 1px 0 0 #FFFFFF,
+        0 24px 50px -12px rgba(15, 23, 42, 0.14);
+    }
+
+    /* Crisp Apple Solid Color Surfaces */
+    .solid-blue {
+      background: linear-gradient(155deg, #0A84FF 0%, #0071E3 60%, #005BB5 100%);
+      box-shadow: inset 0 1px 0 0 rgba(255, 255, 255, 0.45), 0 14px 28px -10px rgba(0, 113, 227, 0.42);
+    }
+
+    .solid-emerald {
+      background: linear-gradient(155deg, #34D399 0%, #10B981 60%, #059669 100%);
+      box-shadow: inset 0 1px 0 0 rgba(255, 255, 255, 0.45), 0 14px 28px -10px rgba(16, 185, 129, 0.36);
+    }
+
+    .solid-coral {
+      background: linear-gradient(155deg, #FF5E54 0%, #FF3B30 60%, #D92D20 100%);
+      box-shadow: inset 0 1px 0 0 rgba(255, 255, 255, 0.42), 0 14px 28px -10px rgba(255, 59, 48, 0.36);
+    }
+
+    .solid-indigo {
+      background: linear-gradient(155deg, #7A78F2 0%, #5856D6 60%, #4341B8 100%);
+      box-shadow: inset 0 1px 0 0 rgba(255, 255, 255, 0.42), 0 14px 28px -10px rgba(88, 86, 214, 0.38);
+    }
+
+    /* Tactile Spring Card Hover */
+    .spring-card {
+      transition: transform 0.35s cubic-bezier(0.22, 1, 0.36, 1), box-shadow 0.35s ease, border-color 0.3s ease;
+    }
+    .spring-card:hover {
+      transform: translateY(-4px);
+      border-color: rgba(0, 113, 227, 0.22);
+      box-shadow:
+        inset 0 1px 0 0 #FFFFFF,
+        0 24px 48px -14px rgba(15, 23, 42, 0.12);
+    }
+
+    /* Custom Light Range Sliders */
+    input[type="range"].apple-slider {
+      -webkit-appearance: none;
+      appearance: none;
+      height: 8px;
+      border-radius: 999px;
+      background: #E5E7EB;
+      outline: none;
+    }
+    input[type="range"].apple-slider::-webkit-slider-thumb {
+      -webkit-appearance: none;
+      appearance: none;
+      width: 22px;
+      height: 22px;
+      border-radius: 50%;
+      background: #FFFFFF;
+      border: 3px solid #0071E3;
+      box-shadow: 0 4px 10px rgba(0, 113, 227, 0.35);
+      cursor: pointer;
+      transition: transform 0.15s ease;
+    }
+    input[type="range"].apple-slider::-webkit-slider-thumb:hover {
+      transform: scale(1.12);
+    }
+
+    /* Custom Light Scrollbar */
+    ::-webkit-scrollbar { width: 7px; height: 7px; }
+    ::-webkit-scrollbar-track { background: #F5F5F7; }
+    ::-webkit-scrollbar-thumb { background: #D1D5DB; border-radius: 999px; }
+    ::-webkit-scrollbar-thumb:hover { background: #0071E3; }
+
+    .no-scrollbar::-webkit-scrollbar { display: none; }
+    .no-scrollbar { -ms-overflow-style: none; scrollbar-width: none; }
+  </style>
+</head>
+<body class="antialiased selection:bg-[#0071E3] selection:text-white">
+
+  <!-- Soft Pastel Ambient Mesh Background -->
+  <div class="fixed inset-0 pointer-events-none z-0 overflow-hidden">
+    <div class="mesh-sky w-[850px] h-[600px] absolute -top-32 left-[-8%]"></div>
+    <div class="mesh-emerald w-[750px] h-[550px] absolute top-16 right-[-10%]"></div>
+    <div class="mesh-rose w-[800px] h-[550px] absolute bottom-[-15%] left-1/3"></div>
+  </div>
+
+  <!-- =========================================================
+       1. FLOATING LIGHT LIQUID-GLASS PILL NAVBAR
+  ========================================================== -->
+  <header class="fixed top-4 inset-x-0 z-40 px-4 sm:px-6 pointer-events-none">
+    <nav class="max-w-6xl mx-auto liquid-glass-strong rounded-full px-3.5 sm:px-5 py-2.5 flex items-center justify-between gap-3 pointer-events-auto">
+      
+      <!-- Brand Identity -->
+      <a href="#" class="flex items-center gap-2.5 pl-1 group">
+        <div class="w-9 h-9 rounded-full solid-blue flex items-center justify-center font-display font-extrabold text-xs text-white tracking-tight group-hover:scale-105 transition-transform">
+          AP
+        </div>
+        <div class="flex flex-col">
+          <div class="flex items-center gap-1.5">
+            <span class="font-display font-extrabold text-sm tracking-tight text-inkPrimary leading-none">A M Pabel</span>
+            <span class="text-inkSecondary text-xs hidden sm:inline">•</span>
+            <span class="text-xs font-semibold text-appleBlue hidden sm:inline">Growth Studio</span>
+          </div>
+          <span class="text-[10px] text-inkSecondary font-medium tracking-wide mt-0.5">Founder &amp; CEO, FramEmpire</span>
+        </div>
+      </a>
+
+      <!-- Center Anchor Links -->
+      <div class="hidden md:flex items-center gap-1 text-xs font-semibold text-inkSecondary">
+        <a href="#campaigns" class="px-3.5 py-1.5 rounded-full hover:bg-black/[0.05] hover:text-inkPrimary transition">Campaigns</a>
+        <a href="#calculator" class="px-3.5 py-1.5 rounded-full hover:bg-black/[0.05] hover:text-inkPrimary transition">ROI Calculator</a>
+        <a href="#stack" class="px-3.5 py-1.5 rounded-full hover:bg-black/[0.05] hover:text-inkPrimary transition">Growth Stack</a>
+        <a href="#strategy-call" class="px-3.5 py-1.5 rounded-full hover:bg-black/[0.05] hover:text-inkPrimary transition">Strategy Call</a>
+      </div>
+
+      <!-- Right Status Pill + Solid Electric Blue CTA -->
+      <div class="flex items-center gap-2.5">
+        <div class="hidden lg:flex items-center gap-2 px-3 py-1.5 rounded-full bg-emerald-500/10 border border-emerald-500/25 text-[11px] font-semibold text-emerald-700">
+          <span class="w-2 h-2 rounded-full bg-emerald-500 animate-pulse"></span>
+          <span>Accepting Q4 Brands</span>
+        </div>
+
+        <button onclick="openBookingModal()"
+          class="px-4 py-2 rounded-full solid-blue text-white text-xs font-bold hover:brightness-105 active:scale-95 transition flex items-center gap-1.5">
+          <span>Book Strategy Call</span>
+          <i data-lucide="arrow-up-right" class="w-3.5 h-3.5"></i>
+        </button>
+      </div>
+    </nav>
+  </header>
+
+  <!-- =========================================================
+       2. HERO SECTION & LIVE CAMPAIGN TELEMETRY DASHBOARD
+  ========================================================== -->
+  <main class="relative z-10 pt-28 sm:pt-32 pb-20">
+    <section class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="grid grid-cols-1 lg:grid-cols-12 gap-8 lg:gap-10 items-center">
+        
+        <!-- Left Column: Executive Positioning & Core Metrics (7 Cols) -->
+        <div class="lg:col-span-7 space-y-6">
+          <div class="inline-flex flex-wrap items-center gap-2 px-3.5 py-1.5 rounded-full liquid-glass text-xs font-semibold text-inkPrimary">
+            <span class="px-2.5 py-0.5 rounded-full solid-blue text-white text-[10px] font-bold uppercase tracking-wider">Growth Architect</span>
+            <span class="text-inkSecondary">Digital Marketing Strategist at <strong class="text-inkPrimary">FramEmpire</strong></span>
+          </div>
+
+          <h1 class="font-display text-4xl sm:text-5xl lg:text-[56px] font-extrabold tracking-tight text-inkPrimary leading-[1.08]">
+            Scaling ambitious brands with <span class="text-transparent bg-clip-text bg-gradient-to-r from-[#0071E3] via-[#5856D6] to-[#10B981]">data-backed performance marketing</span> &amp; creative hooks.
+          </h1>
+
+          <p class="text-inkSecondary text-base sm:text-lg max-w-2xl leading-relaxed">
+            5+ years blending business analytics, full-funnel paid acquisition (<strong class="text-inkPrimary font-semibold">Meta, Google, TikTok Ads</strong>), conversion rate optimization, and high-converting visual storytelling to turn ad spend into predictable revenue.
+          </p>
+
+          <!-- Action Buttons -->
+          <div class="flex flex-wrap items-center gap-3 pt-1">
+            <button onclick="openBookingModal()"
+              class="px-6 py-3.5 rounded-2xl solid-blue text-white font-bold text-sm hover:brightness-105 active:scale-95 transition flex items-center gap-2">
+              <i data-lucide="calendar" class="w-4 h-4"></i>
+              <span>Book Free Growth Audit</span>
+            </button>
+
+            <a href="#campaigns"
+              class="px-6 py-3.5 rounded-2xl liquid-glass hover:bg-white text-inkPrimary font-bold text-sm transition flex items-center gap-2">
+              <span>Explore Case Studies</span>
+              <i data-lucide="arrow-down-right" class="w-4 h-4 text-appleBlue"></i>
+            </a>
+          </div>
+
+          <!-- Solid + Frosted Glass KPI Strip -->
+          <div class="grid grid-cols-3 gap-3 sm:gap-4 pt-3 max-w-xl">
+            <div class="liquid-glass rounded-2xl p-3.5 sm:p-4">
+              <span class="font-mono text-xl sm:text-2xl font-bold text-appleBlue block">4.8x</span>
+              <span class="text-[11px] sm:text-xs font-medium text-inkSecondary mt-0.5 block">Avg Blended ROAS</span>
+            </div>
+            <div class="liquid-glass rounded-2xl p-3.5 sm:p-4">
+              <span class="font-mono text-xl sm:text-2xl font-bold text-emerald-600 block">$2.4M+</span>
+              <span class="text-[11px] sm:text-xs font-medium text-inkSecondary mt-0.5 block">Attributed Revenue</span>
+            </div>
+            <div class="liquid-glass rounded-2xl p-3.5 sm:p-4">
+              <span class="font-mono text-xl sm:text-2xl font-bold text-appleIndigo block">-39%</span>
+              <span class="text-[11px] sm:text-xs font-medium text-inkSecondary mt-0.5 block">Avg CPA Reduction</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- Right Column: Interactive Live Campaign Telemetry Widget (5 Cols) -->
+        <div class="lg:col-span-5">
+          <div class="liquid-glass-strong rounded-[32px] p-5 sm:p-7 relative overflow-hidden">
+            
+            <!-- Widget Header -->
+            <div class="flex items-center justify-between gap-2 mb-5">
+              <div class="flex items-center gap-2">
+                <span class="w-2.5 h-2.5 rounded-full bg-emerald-500 animate-pulse"></span>
+                <span class="font-display font-bold text-sm text-inkPrimary">Live Campaign Telemetry</span>
+              </div>
+              <span class="font-mono text-[11px] font-semibold px-2.5 py-1 rounded-full bg-black/[0.05] text-inkSecondary">
+                LOOKER / CAPI SYNC
+              </span>
+            </div>
+
+            <!-- Interactive Vertical Toggle Tabs -->
+            <div class="grid grid-cols-3 gap-1.5 p-1.5 rounded-2xl bg-black/[0.04] border border-black/[0.05] mb-6">
+              <button onclick="switchTelemetry('ecommerce')" id="tab-ecommerce"
+                class="telemetry-tab py-2 px-2 rounded-xl text-[11px] sm:text-xs font-bold transition-all solid-blue text-white">
+                E-Commerce Scaling
+              </button>
+              <button onclick="switchTelemetry('saas')" id="tab-saas"
+                class="telemetry-tab py-2 px-2 rounded-xl text-[11px] sm:text-xs font-bold transition-all text-inkSecondary hover:text-inkPrimary">
+                SaaS Lead Gen
+              </button>
+              <button onclick="switchTelemetry('edtech')" id="tab-edtech"
+                class="telemetry-tab py-2 px-2 rounded-xl text-[11px] sm:text-xs font-bold transition-all text-inkSecondary hover:text-inkPrimary">
+                EdTech Funnel
+              </button>
+            </div>
+
+            <!-- Dynamic KPI Cards -->
+            <div class="grid grid-cols-2 gap-3.5 mb-6">
+              <div class="rounded-2xl bg-white/90 border border-black/[0.06] p-4 shadow-xs">
+                <div class="flex items-center justify-between text-xs text-inkSecondary mb-1">
+                  <span>Blended ROAS</span>
+                  <span id="tel-roas-badge" class="font-mono text-[10px] font-bold px-2 py-0.5 rounded-full bg-emerald-500/15 text-emerald-700">+312%</span>
+                </div>
+                <div id="tel-roas" class="font-mono text-2xl sm:text-3xl font-extrabold text-inkPrimary">4.85x</div>
+              </div>
+
+              <div class="rounded-2xl bg-white/90 border border-black/[0.06] p-4 shadow-xs">
+                <div class="flex items-center justify-between text-xs text-inkSecondary mb-1">
+                  <span>CPA Efficiency</span>
+                  <span class="font-mono text-[10px] font-bold px-2 py-0.5 rounded-full bg-blue-500/15 text-appleBlue">OPTIMIZED</span>
+                </div>
+                <div id="tel-cpa" class="font-mono text-2xl sm:text-3xl font-extrabold text-emerald-600">-42%</div>
+              </div>
+
+              <div class="rounded-2xl bg-white/90 border border-black/[0.06] p-4 shadow-xs">
+                <span class="text-xs text-inkSecondary block mb-1">Monthly Ad Spend</span>
+                <div id="tel-spend" class="font-mono text-lg sm:text-xl font-bold text-inkPrimary">$28,500</div>
+              </div>
+
+              <div class="rounded-2xl bg-white/90 border border-black/[0.06] p-4 shadow-xs">
+                <span class="text-xs text-inkSecondary block mb-1">Attributed Revenue</span>
+                <div id="tel-rev" class="font-mono text-lg sm:text-xl font-bold text-appleBlue">$138,225</div>
+              </div>
+            </div>
+
+            <!-- Animated Growth Bar Chart -->
+            <div class="rounded-2xl bg-white/85 border border-black/[0.06] p-4">
+              <div class="flex items-center justify-between text-xs mb-3">
+                <span id="tel-chart-title" class="font-semibold text-inkPrimary">6-Week Scaling Trajectory (Meta + Google)</span>
+                <span id="tel-channel-tag" class="font-mono text-[11px] font-bold text-appleBlue">D2C RETAIL</span>
+              </div>
+
+              <div id="telemetryBars" class="h-32 flex items-end justify-between gap-2.5 pt-4 px-1">
+                <!-- Bars animated via JS -->
+              </div>
+
+              <div class="flex items-center justify-between text-[10px] font-mono text-inkSecondary mt-2 pt-2 border-t border-black/[0.05]">
+                <span>WK 01</span>
+                <span>WK 02</span>
+                <span>WK 03</span>
+                <span>WK 04</span>
+                <span>WK 05</span>
+                <span>WK 06</span>
+              </div>
+            </div>
+
+          </div>
+        </div>
+
+      </div>
+    </section>
+
+    <!-- =========================================================
+         3. FILTERABLE CASE STUDIES & CAMPAIGN RESULTS GRID
+    ========================================================== -->
+    <section id="campaigns" class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 pt-24 sm:pt-28">
+      <div class="flex flex-col lg:flex-row lg:items-end justify-between gap-6 mb-9">
+        <div>
+          <span class="inline-block px-3 py-1 rounded-full solid-indigo text-white text-[11px] font-bold uppercase tracking-wider mb-3">
+            Verified Performance
+          </span>
+          <h2 class="font-display text-3xl sm:text-5xl font-extrabold text-inkPrimary tracking-tight">
+            Campaign Case Studies
+          </h2>
+        </div>
+
+        <!-- Category Filter Pills -->
+        <div id="campaignFilterBar" class="flex items-center gap-2 overflow-x-auto no-scrollbar pb-1">
+          <!-- Populated dynamically via JS -->
+        </div>
+      </div>
+
+      <!-- Case Studies Grid -->
+      <div id="caseStudiesGrid" class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
+        <!-- Rendered dynamically via JS -->
+      </div>
+    </section>
+
+    <!-- =========================================================
+         4. INTERACTIVE AD SPEND & ROI / ROAS SIMULATOR
+    ========================================================== -->
+    <section id="calculator" class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 pt-24 sm:pt-28">
+      <div class="liquid-glass-strong rounded-[36px] p-6 sm:p-10 lg:p-12">
+        
+        <div class="flex flex-col md:flex-row md:items-end justify-between gap-4 mb-10">
+          <div>
+            <span class="inline-block px-3 py-1 rounded-full solid-emerald text-white text-[11px] font-bold uppercase tracking-wider mb-3">
+              Forecasting Engine
+            </span>
+            <h2 class="font-display text-3xl sm:text-4xl font-extrabold text-inkPrimary tracking-tight">
+              Interactive Ad Spend &amp; ROAS Simulator
+            </h2>
+          </div>
+          <p class="text-inkSecondary text-xs sm:text-sm max-w-md">
+            Adjust your monthly media budget, average order value, and landing page conversion rate to model projected revenue with FramEmpire's creative-first acquisition framework.
+          </p>
+        </div>
+
+        <div class="grid grid-cols-1 lg:grid-cols-12 gap-8 items-center">
+          
+          <!-- Left: Interactive Sliders (6 Cols) -->
+          <div class="lg:col-span-6 space-y-6 bg-white/80 rounded-3xl p-6 sm:p-7 border border-black/[0.06]">
+            
+            <!-- Slider 1: Monthly Ad Budget -->
+            <div>
+              <div class="flex items-center justify-between mb-2">
+                <label for="budgetSlider" class="text-sm font-bold text-inkPrimary">Monthly Ad Budget</label>
+                <span id="budgetValueLabel" class="font-mono text-base font-extrabold text-appleBlue bg-blue-50 px-3 py-1 rounded-xl border border-blue-200/70">$10,000</span>
+              </div>
+              <input type="range" id="budgetSlider" min="1000" max="50000" step="500" value="10000" oninput="calculateROI()" class="w-full apple-slider" />
+              <div class="flex justify-between text-[11px] font-mono text-inkSecondary mt-1.5">
+                <span>$1,000</span>
+                <span>$25,000</span>
+                <span>$50,000</span>
+              </div>
+            </div>
+
+            <!-- Slider 2: Average Order Value (AOV) -->
+            <div>
+              <div class="flex items-center justify-between mb-2">
+                <label for="aovSlider" class="text-sm font-bold text-inkPrimary">Average Order / LTV Value</label>
+                <span id="aovValueLabel" class="font-mono text-base font-extrabold text-appleIndigo bg-indigo-50 px-3 py-1 rounded-xl border border-indigo-200/70">$120</span>
+              </div>
+              <input type="range" id="aovSlider" min="25" max="500" step="5" value="120" oninput="calculateROI()" class="w-full apple-slider" />
+              <div class="flex justify-between text-[11px] font-mono text-inkSecondary mt-1.5">
+                <span>$25</span>
+                <span>$250</span>
+                <span>$500</span>
+              </div>
+            </div>
+
+            <!-- Slider 3: Target Conversion Rate -->
+            <div>
+              <div class="flex items-center justify-between mb-2">
+                <label for="cvrSlider" class="text-sm font-bold text-inkPrimary">Funnel Conversion Rate (CVR)</label>
+                <span id="cvrValueLabel" class="font-mono text-base font-extrabold text-emerald-700 bg-emerald-50 px-3 py-1 rounded-xl border border-emerald-200/70">3.4%</span>
+              </div>
+              <input type="range" id="cvrSlider" min="1.5" max="6.0" step="0.1" value="3.4" oninput="calculateROI()" class="w-full apple-slider" />
+              <div class="flex justify-between text-[11px] font-mono text-inkSecondary mt-1.5">
+                <span>1.5% (Baseline)</span>
+                <span>3.5% (Optimized)</span>
+                <span>6.0% (High-Intent)</span>
+              </div>
+            </div>
+
+          </div>
+
+          <!-- Right: Live Output Projections (6 Cols) -->
+          <div class="lg:col-span-6 space-y-5">
+            <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+              
+              <!-- Projected Gross Revenue (Solid Electric Blue Card) -->
+              <div class="solid-blue rounded-3xl p-6 text-white">
+                <div class="flex items-center justify-between text-xs font-semibold text-blue-100 mb-2">
+                  <span>Projected Gross Revenue</span>
+                  <i data-lucide="trending-up" class="w-4 h-4"></i>
+                </div>
+                <div id="simRevenue" class="font-mono text-3xl sm:text-4xl font-extrabold tracking-tight">$48,960</div>
+                <p class="text-[11px] text-blue-100 mt-2">Based on $0.83 benchmark blended CPC</p>
+              </div>
+
+              <!-- Projected Blended ROAS (Solid Emerald Card) -->
+              <div class="solid-emerald rounded-3xl p-6 text-white">
+                <div class="flex items-center justify-between text-xs font-semibold text-emerald-50 mb-2">
+                  <span>Projected Blended ROAS</span>
+                  <i data-lucide="bar-chart-3" class="w-4 h-4"></i>
+                </div>
+                <div id="simRoas" class="font-mono text-3xl sm:text-4xl font-extrabold tracking-tight">4.90x</div>
+                <p id="simNetProfit" class="text-[11px] text-emerald-50 mt-2">Net Contribution: +$38,960</p>
+              </div>
+
+              <!-- Projected Qualified Clicks -->
+              <div class="bg-white/90 rounded-2xl p-5 border border-black/[0.06]">
+                <span class="text-xs font-semibold text-inkSecondary block">Est. Qualified Ad Clicks</span>
+                <span id="simClicks" class="font-mono text-2xl font-extrabold text-inkPrimary mt-1 block">12,000</span>
+              </div>
+
+              <!-- Projected Conversions -->
+              <div class="bg-white/90 rounded-2xl p-5 border border-black/[0.06]">
+                <span class="text-xs font-semibold text-inkSecondary block">Est. Monthly Orders / Leads</span>
+                <span id="simConversions" class="font-mono text-2xl font-extrabold text-inkPrimary mt-1 block">408</span>
+              </div>
+            </div>
+
+            <!-- Visual Revenue vs Ad Spend Bar -->
+            <div class="bg-white/90 rounded-2xl p-5 border border-black/[0.06] space-y-3">
+              <div class="flex items-center justify-between text-xs font-bold">
+                <span class="text-inkPrimary">Ad Spend vs. Gross Return Ratio</span>
+                <span id="simEfficiencyLabel" class="font-mono text-emerald-600">79.6% Gross Margin Efficiency</span>
+              </div>
+              <div class="h-3.5 w-full rounded-full bg-gray-200 overflow-hidden flex">
+                <div id="simSpendBar" class="h-full bg-[#FF3B30] transition-all duration-300" style="width: 20%;"></div>
+                <div id="simReturnBar" class="h-full bg-[#10B981] transition-all duration-300" style="width: 80%;"></div>
+              </div>
+              <div class="flex items-center justify-between text-[11px] font-medium text-inkSecondary">
+                <span class="flex items-center gap-1.5"><span class="w-2.5 h-2.5 rounded-full bg-[#FF3B30]"></span> Media Spend</span>
+                <span class="flex items-center gap-1.5"><span class="w-2.5 h-2.5 rounded-full bg-[#10B981]"></span> Net Revenue Return</span>
+              </div>
+            </div>
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- =========================================================
+         5. CORE GROWTH CAPABILITIES & MARKETING STACK BENTO GRID
+    ========================================================== -->
+    <section id="stack" class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 pt-24 sm:pt-28">
+      <div class="flex flex-col sm:flex-row sm:items-end justify-between gap-4 mb-10">
+        <div>
+          <span class="inline-block px-3 py-1 rounded-full solid-coral text-white text-[11px] font-bold uppercase tracking-wider mb-3">
+            Full-Stack Growth Architecture
+          </span>
+          <h2 class="font-display text-3xl sm:text-5xl font-extrabold text-inkPrimary tracking-tight">
+            Capabilities &amp; Marketing Stack
+          </h2>
+        </div>
+        <p class="text-inkSecondary text-xs sm:text-sm max-w-md">
+          Combining algorithmic media buying with in-house FramEmpire creative production and server-side attribution.
+        </p>
+      </div>
+
+      <!-- Light Apple Bento Grid -->
+      <div class="grid grid-cols-1 md:grid-cols-6 gap-5">
+        
+        <!-- Bento 1: Paid Media Buying (Span 3 - Solid Blue) -->
+        <div class="md:col-span-3 solid-blue rounded-[30px] p-7 text-white spring-card flex flex-col justify-between">
+          <div class="flex items-start justify-between gap-4">
+            <div class="w-12 h-12 rounded-2xl bg-white/20 backdrop-blur-md flex items-center justify-center">
+              <i data-lucide="megaphone" class="w-6 h-6 text-white"></i>
+            </div>
+            <span class="px-3 py-1 rounded-full bg-black/20 text-white font-mono text-[11px] font-bold">
+              META • GOOGLE • TIKTOK
+            </span>
+          </div>
+          <div class="mt-8">
+            <h3 class="font-display text-2xl font-extrabold">Paid Media Buying &amp; Scaling</h3>
+            <p class="text-sm text-blue-100 mt-2 leading-relaxed">
+              Full-funnel campaign architecture across Meta Advantage+, Google Performance Max, YouTube In-Stream, and TikTok Spark Ads engineered for profitable scale.
+            </p>
+          </div>
+        </div>
+
+        <!-- Bento 2: Creative Ad Testing & Hook Analytics (Span 3 - Frosted Glass) -->
+        <div class="md:col-span-3 liquid-glass rounded-[30px] p-7 spring-card flex flex-col justify-between">
+          <div class="flex items-start justify-between gap-4">
+            <div class="w-12 h-12 rounded-2xl solid-coral flex items-center justify-center text-white">
+              <i data-lucide="sparkles" class="w-6 h-6"></i>
+            </div>
+            <span class="px-3 py-1 rounded-full bg-rose-500/10 border border-rose-500/20 text-rose-700 font-mono text-[11px] font-bold">
+              3-SECOND HOOK LAB
+            </span>
+          </div>
+          <div class="mt-8">
+            <h3 class="font-display text-2xl font-extrabold text-inkPrimary">Creative Ad Testing &amp; Hook Analytics</h3>
+            <p class="text-sm text-inkSecondary mt-2 leading-relaxed">
+              Data-led modular video ads, thumb-stop rate optimization, and weekly creative iteration sprints produced in-house by the FramEmpire creative studio.
+            </p>
+          </div>
+        </div>
+
+        <!-- Bento 3: Conversion Rate Optimization (CRO) (Span 3 - Frosted Glass) -->
+        <div class="md:col-span-3 liquid-glass rounded-[30px] p-7 spring-card flex flex-col justify-between">
+          <div class="flex items-start justify-between gap-4">
+            <div class="w-12 h-12 rounded-2xl solid-indigo flex items-center justify-center text-white">
+              <i data-lucide="layout-template" class="w-6 h-6"></i>
+            </div>
+            <span class="px-3 py-1 rounded-full bg-indigo-500/10 border border-indigo-500/20 text-indigo-700 font-mono text-[11px] font-bold">
+              CRO &amp; FUNNELS
+            </span>
+          </div>
+          <div class="mt-8">
+            <h3 class="font-display text-2xl font-extrabold text-inkPrimary">CRO &amp; High-Velocity Landing Pages</h3>
+            <p class="text-sm text-inkSecondary mt-2 leading-relaxed">
+              A/B split testing, heatmap friction audits, advertorial pre-sell funnels, and mobile-first checkout optimization that lift conversion rates by 35%+.
+            </p>
+          </div>
+        </div>
+
+        <!-- Bento 4: Full-Funnel Tracking & Attribution (Span 3 - Solid Emerald) -->
+        <div class="md:col-span-3 solid-emerald rounded-[30px] p-7 text-white spring-card flex flex-col justify-between">
+          <div class="flex items-start justify-between gap-4">
+            <div class="w-12 h-12 rounded-2xl bg-white/20 backdrop-blur-md flex items-center justify-center">
+              <i data-lucide="activity" class="w-6 h-6 text-white"></i>
+            </div>
+            <span class="px-3 py-1 rounded-full bg-black/20 text-white font-mono text-[11px] font-bold">
+              GA4 • CAPI • LOOKER
+            </span>
+          </div>
+          <div class="mt-8">
+            <h3 class="font-display text-2xl font-extrabold">Server-Side Attribution &amp; BI</h3>
+            <p class="text-sm text-emerald-50 mt-2 leading-relaxed">
+              Bulletproof Google Tag Manager, GA4 event modeling, Meta Conversions API (CAPI), and real-time Looker Studio executive dashboards.
+            </p>
+          </div>
+        </div>
+
+      </div>
+    </section>
+
+    <!-- =========================================================
+         6. STRATEGY CALL CTA BANNER
+    ========================================================== -->
+    <section id="strategy-call" class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 pt-24 sm:pt-28">
+      <div class="liquid-glass-strong rounded-[36px] p-8 sm:p-12 relative overflow-hidden">
+        <div class="flex flex-col lg:flex-row lg:items-center justify-between gap-8">
+          <div class="max-w-2xl space-y-3">
+            <span class="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-blue-500/10 border border-blue-500/20 text-appleBlue text-xs font-bold">
+              <span class="w-2 h-2 rounded-full bg-appleBlue animate-pulse"></span>
+              1-on-1 Growth Architecture Session
+            </span>
+            <h2 class="font-display text-3xl sm:text-5xl font-extrabold text-inkPrimary tracking-tight">
+              Ready to unlock profitable scale?
+            </h2>
+            <p class="text-inkSecondary text-sm sm:text-base leading-relaxed">
+              Book a 30-minute strategy call with <strong class="text-inkPrimary">A M Pabel</strong> to audit your current ad account, identify funnel leaks, and map out a 90-day scaling roadmap.
+            </p>
+          </div>
+
+          <div class="flex flex-col sm:flex-row items-stretch sm:items-center gap-3 shrink-0">
+            <button onclick="openBookingModal()"
+              class="px-7 py-4 rounded-2xl solid-blue text-white font-bold text-sm hover:brightness-105 active:scale-95 transition flex items-center justify-center gap-2">
+              <i data-lucide="calendar-check" class="w-4 h-4"></i>
+              <span>Book Strategy Call</span>
+            </button>
+
+            <button onclick="copyEmail()"
+              class="px-6 py-4 rounded-2xl bg-white hover:bg-gray-50 border border-black/10 text-inkPrimary font-bold text-sm transition flex items-center justify-center gap-2 shadow-xs">
+              <i data-lucide="mail" class="w-4 h-4 text-appleBlue"></i>
+              <span>info@ampabel.com</span>
+            </button>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- =========================================================
+       CLEAN LIGHT APPLE-STYLE FOOTER
+  ========================================================== -->
+  <footer class="relative z-10 border-t border-black/[0.07] bg-white/75 backdrop-blur-xl">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-8 flex flex-col sm:flex-row items-center justify-between gap-4 text-xs text-inkSecondary">
+      <div class="flex flex-wrap items-center justify-center sm:justify-start gap-2.5">
+        <span class="font-display font-extrabold text-inkPrimary">A M Pabel</span>
+        <span>•</span>
+        <span>Founder &amp; CEO, <strong class="text-inkPrimary">FramEmpire</strong></span>
+        <span>•</span>
+        <a href="https://www.ampabel.com" target="_blank" rel="noopener" class="text-appleBlue font-semibold hover:underline">www.ampabel.com</a>
+      </div>
+
+      <div class="flex items-center gap-5 font-medium">
+        <a href="mailto:info@ampabel.com" class="hover:text-inkPrimary transition">info@ampabel.com</a>
+        <a href="#campaigns" class="hover:text-inkPrimary transition">Campaigns</a>
+        <a href="#calculator" class="hover:text-inkPrimary transition">ROI Calculator</a>
+        <button onclick="openBookingModal()" class="text-appleBlue font-bold hover:underline">Book Strategy Call</button>
+      </div>
+    </div>
+  </footer>
+
+  <!-- =========================================================
+       CASE STUDY LIGHTBOX MODAL
+  ========================================================== -->
+  <div id="caseStudyModal" class="fixed inset-0 z-50 hidden items-center justify-center p-4 bg-slate-900/45 backdrop-blur-md">
+    <div class="liquid-glass-strong max-w-4xl w-full rounded-[32px] overflow-hidden shadow-2xl max-h-[92vh] overflow-y-auto">
+      <div id="caseStudyModalBody">
+        <!-- Populated dynamically -->
+      </div>
+    </div>
+  </div>
+
+  <!-- =========================================================
+       STRATEGY CALL BOOKING MODAL
+  ========================================================== -->
+  <div id="bookingModal" class="fixed inset-0 z-50 hidden items-center justify-center p-4 bg-slate-900/45 backdrop-blur-md">
+    <div class="liquid-glass-strong max-w-lg w-full rounded-[32px] p-6 sm:p-8 relative shadow-2xl">
+      <button onclick="closeBookingModal()" class="absolute top-5 right-5 p-2 rounded-full bg-black/[0.05] hover:bg-black/10 text-inkSecondary hover:text-inkPrimary transition">
+        <i data-lucide="x" class="w-4 h-4"></i>
+      </button>
+
+      <!-- Step 1: Booking Form -->
+      <div id="bookingFormStep">
+        <div class="flex items-center gap-3 mb-2">
+          <div class="w-10 h-10 rounded-full solid-blue flex items-center justify-center text-white">
+            <i data-lucide="rocket" class="w-5 h-5"></i>
+          </div>
+          <div>
+            <h3 class="font-display text-xl font-extrabold text-inkPrimary">Book Your Strategy Call</h3>
+            <p class="text-xs text-inkSecondary">1-on-1 Growth Audit with A M Pabel • FramEmpire</p>
+          </div>
+        </div>
+
+        <form onsubmit="submitStrategyBooking(event)" class="mt-5 space-y-4">
+          <div class="grid grid-cols-1 sm:grid-cols-2 gap-3.5">
+            <div>
+              <label class="block text-xs font-bold text-inkPrimary mb-1">Your Name</label>
+              <input type="text" id="leadName" required placeholder="e.g. Sarah Jenkins"
+                class="w-full bg-white border border-black/10 focus:border-appleBlue rounded-2xl px-4 py-2.5 text-sm text-inkPrimary placeholder-gray-400 focus:outline-none" />
+            </div>
+            <div>
+              <label class="block text-xs font-bold text-inkPrimary mb-1">Work Email</label>
+              <input type="email" id="leadEmail" required placeholder="sarah@brand.com"
+                class="w-full bg-white border border-black/10 focus:border-appleBlue rounded-2xl px-4 py-2.5 text-sm text-inkPrimary placeholder-gray-400 focus:outline-none" />
+            </div>
+          </div>
+
+          <div>
+            <label class="block text-xs font-bold text-inkPrimary mb-1">Website or Store URL</label>
+            <input type="url" id="leadWebsite" required placeholder="https://yourbrand.com"
+              class="w-full bg-white border border-black/10 focus:border-appleBlue rounded-2xl px-4 py-2.5 text-sm text-inkPrimary placeholder-gray-400 focus:outline-none" />
+          </div>
+
+          <div class="grid grid-cols-1 sm:grid-cols-2 gap-3.5">
+            <div>
+              <label class="block text-xs font-bold text-inkPrimary mb-1">Campaign Goal</label>
+              <select id="leadGoal"
+                class="w-full bg-white border border-black/10 focus:border-appleBlue rounded-2xl px-3.5 py-2.5 text-sm text-inkPrimary focus:outline-none">
+                <option value="Scale Paid Ads">Scale Paid Ads</option>
+                <option value="Funnel Audit">Funnel Audit &amp; CRO</option>
+                <option value="Full-Stack Growth Partner">Full-Stack Growth Partner</option>
+              </select>
+            </div>
+            <div>
+              <label class="block text-xs font-bold text-inkPrimary mb-1">Monthly Ad Budget Tier</label>
+              <select id="leadBudget"
+                class="w-full bg-white border border-black/10 focus:border-appleBlue rounded-2xl px-3.5 py-2.5 text-sm text-inkPrimary focus:outline-none">
+                <option value="$3,000 – $10,000 / mo">$3,000 – $10,000 / mo</option>
+                <option value="$10,000 – $30,000 / mo">$10,000 – $30,000 / mo</option>
+                <option value="$30,000+ / mo">$30,000+ / mo</option>
+              </select>
+            </div>
+          </div>
+
+          <button type="submit"
+            class="w-full py-3.5 rounded-2xl solid-blue text-white font-bold text-sm hover:brightness-105 transition flex items-center justify-center gap-2">
+            <span>Confirm Strategy Call Request</span>
+            <i data-lucide="arrow-right" class="w-4 h-4"></i>
+          </button>
+        </form>
+      </div>
+
+      <!-- Step 2: Instant Confirmation -->
+      <div id="bookingSuccessStep" class="hidden text-center py-6 space-y-4">
+        <div class="w-16 h-16 rounded-full solid-emerald flex items-center justify-center mx-auto text-white shadow-lg">
+          <i data-lucide="check" class="w-8 h-8 stroke-[3]"></i>
+        </div>
+        <div>
+          <span class="px-3 py-1 rounded-full bg-blue-50 text-appleBlue font-mono text-xs font-bold border border-blue-200/70">
+            AUDIT REF #<span id="bookingRefId">GROW-8841</span>
+          </span>
+          <h3 class="font-display text-2xl font-extrabold text-inkPrimary mt-3">Strategy Session Requested!</h3>
+          <p class="text-sm text-inkSecondary mt-1.5 leading-relaxed">
+            Thank you, <span id="confirmLeadName" class="text-inkPrimary font-bold">Partner</span>. A M Pabel will audit <span id="confirmLeadSite" class="text-appleBlue font-semibold">your website</span> and send calendar times from <strong class="text-inkPrimary">info@ampabel.com</strong> within 4 business hours.
+          </p>
+        </div>
+        <button onclick="closeBookingModal()"
+          class="w-full py-3 rounded-2xl bg-inkPrimary text-white font-bold text-sm hover:bg-black transition">
+          Return to Portfolio
+        </button>
+      </div>
+    </div>
+  </div>
+
+  <!-- Toast Pill Notification -->
+  <div id="toastPill" class="fixed bottom-6 left-1/2 -translate-x-1/2 z-50 px-5 py-2.5 rounded-full bg-inkPrimary text-white text-xs font-semibold shadow-2xl opacity-0 pointer-events-none transition-all duration-300"></div>
+
+  <!-- =========================================================
+       INTERACTIVE GROWTH PORTFOLIO ENGINE (JAVASCRIPT)
+  ========================================================== -->
+  <script>
+    /**
+     * 1. LIVE CAMPAIGN TELEMETRY DATA (HERO WIDGET)
+     */
+    const TELEMETRY_DATA = {
+      ecommerce: {
+        roas: "4.85x",
+        roasBadge: "+312%",
+        cpa: "-42%",
+        spend: "$28,500",
+        rev: "$138,225",
+        chartTitle: "6-Week Scaling Trajectory (Meta + Google)",
+        channelTag: "D2C RETAIL",
+        bars: [34, 48, 56, 72, 86, 100],
+        barColor: "solid-blue"
+      },
+      saas: {
+        roas: "6.20x",
+        roasBadge: "+410% PIPELINE",
+        cpa: "-36%",
+        spend: "$19,000",
+        rev: "$117,800",
+        chartTitle: "Qualified Demo Pipeline Velocity",
+        channelTag: "B2B SAAS",
+        bars: [28, 42, 60, 74, 88, 96],
+        barColor: "solid-indigo"
+      },
+      edtech: {
+        roas: "5.40x",
+        roasBadge: "12.4K LEADS",
+        cpa: "-48%",
+        spend: "$14,200",
+        rev: "$76,680",
+        chartTitle: "Student Enrollment Conversion Curve",
+        channelTag: "EDTECH FUNNEL",
+        bars: [30, 52, 64, 78, 91, 100],
+        barColor: "solid-emerald"
+      }
+    };
+
+    function switchTelemetry(key) {
+      const data = TELEMETRY_DATA[key];
+      if (!data) return;
+
+      // Update Tab Active Styling
+      document.querySelectorAll(".telemetry-tab").forEach(btn => {
+        btn.className = "telemetry-tab py-2 px-2 rounded-xl text-[11px] sm:text-xs font-bold transition-all text-inkSecondary hover:text-inkPrimary";
+      });
+      const activeBtn = document.getElementById(`tab-${key}`);
+      activeBtn.className = `telemetry-tab py-2 px-2 rounded-xl text-[11px] sm:text-xs font-bold transition-all ${data.barColor} text-white`;
+
+      // Update Numbers
+      document.getElementById("tel-roas").textContent = data.roas;
+      document.getElementById("tel-roas-badge").textContent = data.roasBadge;
+      document.getElementById("tel-cpa").textContent = data.cpa;
+      document.getElementById("tel-spend").textContent = data.spend;
+      document.getElementById("tel-rev").textContent = data.rev;
+      document.getElementById("tel-chart-title").textContent = data.chartTitle;
+      document.getElementById("tel-channel-tag").textContent = data.channelTag;
+
+      // Render Animated Growth Bars
+      const barsContainer = document.getElementById("telemetryBars");
+      barsContainer.innerHTML = data.bars.map(height => `
+        <div class="flex-1 h-full flex items-end">
+          <div class="w-full rounded-t-xl ${data.barColor} transition-all duration-500" style="height: ${height}%;"></div>
+        </div>
+      `).join("");
+    }
+
+    /**
+     * 2. CASE STUDIES & CAMPAIGN RESULTS DATA
+     */
+    const CASE_STUDIES = [
+      {
+        id: 1,
+        title: "Artora Luxury Art E-Commerce",
+        client: "Artora Fine Prints",
+        category: "Meta & TikTok Ads",
+        headlineMetric: "+340% ROAS",
+        secondaryMetric: "$142K Monthly Run-Rate",
+        badgeClass: "solid-blue",
+        channels: ["Meta Advantage+", "TikTok Spark Ads", "CAPI"],
+        image: "https://images.unsplash.com/photo-1513519245088-0e12902e5a38?auto=format&fit=crop&w=1000&q=85",
+        challenge: "High CPMs and plateaued cold-traffic conversions on gallery-grade framed wall art with a $185 average order value.",
+        hookStrategy: "Produced 18 interior-transformation video hooks showing bare walls turning into museum spaces within 3 seconds, paired with creator voiceovers.",
+        funnelArchitecture: "Dynamic catalog retargeting + custom bundle landing page offering free framing upgrades at checkout.",
+        verifiedResults: [
+          "Scaled monthly ad spend from $8K to $34K at 4.4x blended ROAS",
+          "Reduced cost-per-acquisition (CPA) by 41% in 45 days",
+          "Lifted Average Order Value from $140 to $196 via bundle upsells"
+        ]
+      },
+      {
+        id: 2,
+        title: "Glamcus Fashion D2C Scale",
+        client: "Glamcus Apparel",
+        category: "Funnel & CRO",
+        headlineMetric: "-38% CAC",
+        secondaryMetric: "4.9% Store Conversion Rate",
+        badgeClass: "solid-coral",
+        channels: ["Meta Ads", "Shopify CRO", "Klaviyo Flows"],
+        image: "https://images.unsplash.com/photo-1441986300917-64674bd600d8?auto=format&fit=crop&w=1000&q=85",
+        challenge: "Strong social engagement but high cart abandonment (78%) and rising customer acquisition costs during seasonal drops.",
+        hookStrategy: "Launched '3 Ways to Style' rapid-cut UGC lookbooks with split-screen fabric close-ups and social proof captions.",
+        funnelArchitecture: "Rebuilt mobile product detail pages with sticky express checkout, size-finder quiz, and 3-step abandoned cart SMS/email flows.",
+        verifiedResults: [
+          "Cut Customer Acquisition Cost (CAC) by 38% across cold audiences",
+          "Increased mobile checkout completion rate from 2.8% to 4.9%",
+          "Generated $210K+ in attributed Q4 seasonal launch revenue"
+        ]
+      },
+      {
+        id: 3,
+        title: "EdTech IELTS Acquisition Engine",
+        client: "PrepGlobal Academy",
+        category: "Meta & TikTok Ads",
+        headlineMetric: "12.4K Leads",
+        secondaryMetric: "$1.45 Cost Per Qualified Lead",
+        badgeClass: "solid-emerald",
+        channels: ["Meta Lead Ads", "YouTube Shorts", "WhatsApp CRM"],
+        image: "https://images.unsplash.com/photo-1522202176988-66273c2fd55f?auto=format&fit=crop&w=1000&q=85",
+        challenge: "Unqualified webinar sign-ups with low live attendance and high counselor follow-up overhead.",
+        hookStrategy: "Created band-score breakdown Reels ('Why 82% fail IELTS Writing Task 2') leading into an instant diagnostic score quiz.",
+        funnelArchitecture: "Interactive 60-second Band Predictor funnel integrated directly with automated WhatsApp reminders and counselor booking.",
+        verifiedResults: [
+          "Generated 12,400+ verified student leads at $1.45 CPL",
+          "Boosted live masterclass show-up rate from 24% to 61%",
+          "Achieved 5.4x return on ad spend on flagship cohort enrollments"
+        ]
+      },
+      {
+        id: 4,
+        title: "SaaS B2B Pipeline & Search Capture",
+        client: "FlowMetric Cloud",
+        category: "Google Search & SEO",
+        headlineMetric: "6.2x Pipeline ROI",
+        secondaryMetric: "+185% SQL Demo Bookings",
+        badgeClass: "solid-indigo",
+        channels: ["Google Search", "LinkedIn Retargeting", "GA4"],
+        image: "https://images.unsplash.com/photo-1460925895917-afdab827c52f?auto=format&fit=crop&w=1000&q=85",
+        challenge: "Wasted search spend on broad informational keywords and low demo conversion from enterprise decision-makers.",
+        hookStrategy: "Restructured search campaigns around high-intent competitor comparison queries paired with 45-second interactive product walkthrough ads.",
+        funnelArchitecture: "Dedicated industry-specific comparison landing pages with embedded ROI calculators and instant HubSpot calendar routing.",
+        verifiedResults: [
+          "Increased Sales Qualified Leads (SQLs) by 185% quarter-over-quarter",
+          "Eliminated 44% of wasted non-converting search keyword spend",
+          "Generated $480K+ in verified B2B annual contract pipeline"
+        ]
+      },
+      {
+        id: 5,
+        title: "FinTech Mobile App Install Sprint",
+        client: "PaySwift Wallet",
+        category: "Brand Launch",
+        headlineMetric: "85K+ Installs",
+        secondaryMetric: "$0.68 CPI • 64% KYC Rate",
+        badgeClass: "solid-blue",
+        channels: ["Google App Campaigns", "TikTok Ads", "AppsFlyer"],
+        image: "https://images.unsplash.com/photo-1563986768609-322da13575f3?auto=format&fit=crop&w=1000&q=85",
+        challenge: "Needed rapid user acquisition for a new digital wallet launch while maintaining strict KYC verification quality.",
+        hookStrategy: "Produced relatable everyday payment scenario micro-ads highlighting instant cashback and zero-fee transfers.",
+        funnelArchitecture: "Deep-linked App Store & Play Store product pages synced with AppsFlyer post-install KYC event optimization.",
+        verifiedResults: [
+          "Drove 85,000+ verified app installs within the first 60 days",
+          "Maintained $0.68 blended CPI (32% below target benchmark)",
+          "64% of installed users completed full KYC and first transaction"
+        ]
+      },
+      {
+        id: 6,
+        title: "FramEmpire Content-to-Client Funnel",
+        client: "FramEmpire Growth Lab",
+        category: "Funnel & CRO",
+        headlineMetric: "3.1M Organic Reach",
+        secondaryMetric: "28 High-Ticket Retainers",
+        badgeClass: "solid-emerald",
+        channels: ["Organic Video", "Retargeting Ads", "Looker Studio"],
+        image: "https://images.unsplash.com/photo-1551288049-bebda4e38f71?auto=format&fit=crop&w=1000&q=85",
+        challenge: "Turning educational marketing & video storytelling content into predictable inbound B2B retainer clients without cold outreach.",
+        hookStrategy: "Published data-backed campaign teardown videos breaking down real ad hooks, retention graphs, and landing page wireframes.",
+        funnelArchitecture: "Engaged video viewers automatically entered a $5/day omnipresent retargeting sequence leading to a free growth audit funnel.",
+        verifiedResults: [
+          "Generated 3.1M+ targeted organic views across founders & CMOs",
+          "Closed 28 high-ticket monthly growth & creative retainers",
+          "Maintained sub-$45 cost per booked executive discovery call"
+        ]
+      }
+    ];
+
+    const CAMPAIGN_CATEGORIES = [
+      "All Campaigns",
+      "Meta & TikTok Ads",
+      "Google Search & SEO",
+      "Funnel & CRO",
+      "Brand Launch"
+    ];
+
+    let activeCampaignFilter = "All Campaigns";
+
+    function renderCampaignFilters() {
+      const container = document.getElementById("campaignFilterBar");
+      container.innerHTML = CAMPAIGN_CATEGORIES.map(cat => {
+        const isActive = activeCampaignFilter === cat;
+        return `
+          <button onclick="selectCampaignFilter('${cat}')"
+            class="px-4 py-2 rounded-full text-xs font-bold whitespace-nowrap transition-all ${
+              isActive
+                ? "solid-blue text-white"
+                : "liquid-glass text-inkSecondary hover:text-inkPrimary hover:bg-white"
+            }">
+            ${cat}
+          </button>
+        `;
+      }).join("");
+    }
+
+    function selectCampaignFilter(cat) {
+      activeCampaignFilter = cat;
+      renderCampaignFilters();
+      renderCaseStudies();
+    }
+
+    function renderCaseStudies() {
+      const grid = document.getElementById("caseStudiesGrid");
+      const filtered = activeCampaignFilter === "All Campaigns"
+        ? CASE_STUDIES
+        : CASE_STUDIES.filter(c => c.category === activeCampaignFilter);
+
+      grid.innerHTML = filtered.map(study => `
+        <article onclick="openCaseStudyModal(${study.id})"
+          class="liquid-glass rounded-[30px] overflow-hidden spring-card cursor-pointer flex flex-col justify-between group">
+          
+          <div>
+            <!-- Campaign Visual Thumbnail -->
+            <div class="relative aspect-[16/10] bg-gray-100 overflow-hidden">
+              <img src="${study.image}"
+                onerror="this.src='https://placehold.co/900x560/e0f2fe/1d1d1f?text=${encodeURIComponent(study.title)}'"
+                alt="${study.title}"
+                loading="lazy"
+                class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500" />
+              
+              <div class="absolute inset-0 bg-gradient-to-t from-black/55 via-transparent to-black/15"></div>
+
+              <!-- Solid Color Category Tag -->
+              <span class="absolute top-3.5 left-3.5 px-3 py-1 rounded-full ${study.badgeClass} text-[11px] font-bold text-white shadow-md">
+                ${study.category}
+              </span>
+
+              <!-- Key Metric Pill -->
+              <div class="absolute bottom-3.5 left-3.5 right-3.5 flex items-center justify-between gap-2">
+                <span class="px-3 py-1 rounded-full bg-white/95 backdrop-blur-md text-inkPrimary font-mono text-xs font-extrabold shadow-sm">
+                  ${study.headlineMetric}
+                </span>
+                <span class="px-2.5 py-1 rounded-full bg-black/65 backdrop-blur-md text-white font-mono text-[10px] font-semibold">
+                  ${study.secondaryMetric}
+                </span>
+              </div>
+            </div>
+
+            <!-- Content Body -->
+            <div class="p-6 pb-3">
+              <span class="text-xs font-semibold text-inkSecondary">${study.client}</span>
+              <h3 class="font-display text-xl font-extrabold text-inkPrimary group-hover:text-appleBlue transition-colors mt-1 leading-snug">
+                ${study.title}
+              </h3>
+              <p class="text-xs text-inkSecondary mt-2 line-clamp-2 leading-relaxed">
+                ${study.challenge}
+              </p>
+            </div>
+          </div>
+
+          <!-- Footer Channels & Inspect Button -->
+          <div class="px-6 pb-6 pt-3 flex items-center justify-between gap-2 border-t border-black/[0.05] mt-2">
+            <div class="flex flex-wrap gap-1.5">
+              ${study.channels.slice(0, 2).map(ch => `
+                <span class="px-2.5 py-0.5 rounded-full bg-black/[0.04] text-[11px] font-semibold text-inkSecondary">
+                  ${ch}
+                </span>
+              `).join("")}
+            </div>
+
+            <button type="button"
+              class="text-xs font-bold text-appleBlue group-hover:translate-x-0.5 transition-transform flex items-center gap-1 shrink-0">
+              <span>Inspect Campaign</span>
+              <i data-lucide="arrow-up-right" class="w-3.5 h-3.5"></i>
+            </button>
+          </div>
+        </article>
+      `).join("");
+
+      lucide.createIcons();
+    }
+
+    function openCaseStudyModal(id) {
+      const study = CASE_STUDIES.find(c => c.id === id);
+      if (!study) return;
+
+      const modal = document.getElementById("caseStudyModal");
+      const body = document.getElementById("caseStudyModalBody");
+
+      body.innerHTML = `
+        <!-- Top Visual Header -->
+        <div class="relative h-60 sm:h-72 bg-gray-200 overflow-hidden">
+          <img src="${study.image}"
+            onerror="this.src='https://placehold.co/1200x500/e0f2fe/1d1d1f?text=${encodeURIComponent(study.title)}'"
+            alt="${study.title}"
+            class="w-full h-full object-cover" />
+          <div class="absolute inset-0 bg-gradient-to-t from-black/80 via-black/30 to-black/25"></div>
+
+          <button onclick="closeCaseStudyModal()"
+            class="absolute top-4 right-4 p-2.5 rounded-full bg-white/90 hover:bg-white text-inkPrimary shadow-lg transition">
+            <i data-lucide="x" class="w-4 h-4"></i>
+          </button>
+
+          <div class="absolute bottom-5 inset-x-6 sm:inset-x-8 flex flex-wrap items-end justify-between gap-4">
+            <div>
+              <span class="inline-block px-3 py-1 rounded-full ${study.badgeClass} text-[11px] font-bold text-white uppercase tracking-wider mb-2">
+                ${study.category} • ${study.client}
+              </span>
+              <h3 class="font-display text-2xl sm:text-3xl font-extrabold text-white">${study.title}</h3>
+            </div>
+            <div class="px-4 py-2 rounded-2xl bg-white/95 backdrop-blur-md text-right shadow-lg">
+              <span class="font-mono text-lg sm:text-xl font-extrabold text-appleBlue block leading-none">${study.headlineMetric}</span>
+              <span class="font-mono text-[10px] font-semibold text-inkSecondary">${study.secondaryMetric}</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- Detailed Growth Breakdown -->
+        <div class="p-6 sm:p-8 space-y-6 bg-white/95">
+          <div class="grid grid-cols-1 md:grid-cols-3 gap-4">
+            <div class="p-4 rounded-2xl bg-[#F5F5F7] border border-black/[0.06]">
+              <div class="flex items-center gap-2 text-appleCoral text-xs font-extrabold uppercase mb-1.5">
+                <i data-lucide="alert-circle" class="w-4 h-4"></i> The Challenge
+              </div>
+              <p class="text-xs text-inkSecondary leading-relaxed">${study.challenge}</p>
+            </div>
+
+            <div class="p-4 rounded-2xl bg-[#F5F5F7] border border-black/[0.06]">
+              <div class="flex items-center gap-2 text-appleBlue text-xs font-extrabold uppercase mb-1.5">
+                <i data-lucide="sparkles" class="w-4 h-4"></i> Targeting &amp; Hook Strategy
+              </div>
+              <p class="text-xs text-inkSecondary leading-relaxed">${study.hookStrategy}</p>
+            </div>
+
+            <div class="p-4 rounded-2xl bg-[#F5F5F7] border border-black/[0.06]">
+              <div class="flex items-center gap-2 text-appleIndigo text-xs font-extrabold uppercase mb-1.5">
+                <i data-lucide="git-branch" class="w-4 h-4"></i> Funnel Architecture
+              </div>
+              <p class="text-xs text-inkSecondary leading-relaxed">${study.funnelArchitecture}</p>
+            </div>
+          </div>
+
+          <!-- Verified Results Box -->
+          <div class="p-5 rounded-2xl bg-emerald-50/80 border border-emerald-200/80">
+            <h4 class="font-display text-sm font-extrabold text-emerald-900 flex items-center gap-2 mb-3">
+              <i data-lucide="check-circle-2" class="w-4 h-4 text-emerald-600"></i>
+              Verified Performance Outcomes
+            </h4>
+            <ul class="grid grid-cols-1 sm:grid-cols-3 gap-3">
+              ${study.verifiedResults.map(res => `
+                <li class="bg-white/90 rounded-xl p-3 border border-emerald-200/60 text-xs font-semibold text-inkPrimary leading-snug">
+                  ${res}
+                </li>
+              `).join("")}
+            </ul>
+          </div>
+
+          <div class="flex flex-wrap items-center justify-between gap-3 pt-2 border-t border-black/[0.07]">
+            <div class="flex flex-wrap gap-1.5">
+              ${study.channels.map(ch => `
+                <span class="px-3 py-1 rounded-full bg-[#F5F5F7] border border-black/[0.07] font-mono text-[11px] font-semibold text-inkPrimary">
+                  ${ch}
+                </span>
+              `).join("")}
+            </div>
+
+            <button onclick="closeCaseStudyModal(); openBookingModal();"
+              class="px-6 py-3 rounded-full solid-blue text-white text-xs font-bold hover:brightness-105 transition flex items-center gap-2">
+              <span>Replicate This Funnel</span>
+              <i data-lucide="arrow-right" class="w-3.5 h-3.5"></i>
+            </button>
+          </div>
+        </div>
+      `;
+
+      modal.classList.remove("hidden");
+      modal.classList.add("flex");
+      lucide.createIcons();
+    }
+
+    function closeCaseStudyModal() {
+      const modal = document.getElementById("caseStudyModal");
+      modal.classList.add("hidden");
+      modal.classList.remove("flex");
+    }
+
+    /**
+     * 3. INTERACTIVE AD SPEND & ROI / ROAS SIMULATOR
+     */
+    function calculateROI() {
+      const budget = parseFloat(document.getElementById("budgetSlider").value);
+      const aov = parseFloat(document.getElementById("aovSlider").value);
+      const cvr = parseFloat(document.getElementById("cvrSlider").value);
+
+      // Update Slider Pill Labels
+      document.getElementById("budgetValueLabel").textContent = `$${budget.toLocaleString("en-US")}`;
+      document.getElementById("aovValueLabel").textContent = `$${aov.toLocaleString("en-US")}`;
+      document.getElementById("cvrValueLabel").textContent = `${cvr.toFixed(1)}%`;
+
+      // Performance Modeling (Benchmark blended CPC = $0.83)
+      const avgCpc = 0.8333;
+      const clicks = Math.round(budget / avgCpc);
+      const conversions = Math.round(clicks * (cvr / 100));
+      const grossRevenue = conversions * aov;
+      const roas = budget > 0 ? (grossRevenue / budget) : 0;
+      const netContribution = grossRevenue - budget;
+
+      // Update Metric Outputs
+      document.getElementById("simClicks").textContent = clicks.toLocaleString("en-US");
+      document.getElementById("simConversions").textContent = conversions.toLocaleString("en-US");
+      document.getElementById("simRevenue").textContent = `$${grossRevenue.toLocaleString("en-US")}`;
+      document.getElementById("simRoas").textContent = `${roas.toFixed(2)}x`;
+      document.getElementById("simNetProfit").textContent = netContribution >= 0
+        ? `Net Contribution: +$${netContribution.toLocaleString("en-US")}`
+        : `Net Contribution: -$${Math.abs(netContribution).toLocaleString("en-US")}`;
+
+      // Update Visual Spend vs Return Ratio Bar
+      const totalVolume = budget + Math.max(0, grossRevenue);
+      const spendPct = totalVolume > 0 ? Math.max(8, Math.min(92, (budget / totalVolume) * 100)) : 50;
+      const returnPct = 100 - spendPct;
+
+      document.getElementById("simSpendBar").style.width = `${spendPct}%`;
+      document.getElementById("simReturnBar").style.width = `${returnPct}%`;
+      document.getElementById("simEfficiencyLabel").textContent = `${returnPct.toFixed(1)}% Gross Return Share`;
+    }
+
+    /**
+     * 4. STRATEGY CALL BOOKING MODAL & CLIPBOARD
+     */
+    function openBookingModal() {
+      document.getElementById("bookingFormStep").classList.remove("hidden");
+      document.getElementById("bookingSuccessStep").classList.add("hidden");
+      const modal = document.getElementById("bookingModal");
+      modal.classList.remove("hidden");
+      modal.classList.add("flex");
+      lucide.createIcons();
+    }
+
+    function closeBookingModal() {
+      const modal = document.getElementById("bookingModal");
+      modal.classList.add("hidden");
+      modal.classList.remove("flex");
+    }
+
+    function submitStrategyBooking(e) {
+      e.preventDefault();
+      const name = document.getElementById("leadName").value.trim();
+      const site = document.getElementById("leadWebsite").value.trim();
+      const refNum = "GROW-" + Math.floor(1000 + Math.random() * 9000);
+
+      document.getElementById("confirmLeadName").textContent = name;
+      document.getElementById("confirmLeadSite").textContent = site;
+      document.getElementById("bookingRefId").textContent = refNum;
+
+      document.getElementById("bookingFormStep").classList.add("hidden");
+      document.getElementById("bookingSuccessStep").classList.remove("hidden");
+      lucide.createIcons();
+      showToast("Strategy call request sent to A M Pabel!");
+    }
+
+    function copyEmail() {
+      const email = "info@ampabel.com";
+      if (navigator.clipboard && navigator.clipboard.writeText) {
+        navigator.clipboard.writeText(email).then(() => {
+          showToast("Copied info@ampabel.com to clipboard");
+        }).catch(() => fallbackCopyEmail(email));
+      } else {
+        fallbackCopyEmail(email);
+      }
+    }
+
+    function fallbackCopyEmail(email) {
+      const temp = document.createElement("input");
+      temp.value = email;
+      document.body.appendChild(temp);
+      temp.select();
+      document.execCommand("copy");
+      document.body.removeChild(temp);
+      showToast("Copied info@ampabel.com to clipboard");
+    }
+
+    function showToast(msg) {
+      const toast = document.getElementById("toastPill");
+      toast.textContent = msg;
+      toast.classList.remove("opacity-0");
+      setTimeout(() => toast.classList.add("opacity-0"), 2600);
+    }
+
+    // Close modals on backdrop click or Escape key
+    document.getElementById("caseStudyModal").addEventListener("click", (e) => {
+      if (e.target.id === "caseStudyModal") closeCaseStudyModal();
+    });
+    document.getElementById("bookingModal").addEventListener("click", (e) => {
+      if (e.target.id === "bookingModal") closeBookingModal();
+    });
+    document.addEventListener("keydown", (e) => {
+      if (e.key === "Escape") {
+        closeCaseStudyModal();
+        closeBookingModal();
+      }
+    });
+
+    /**
+     * 5. INITIALIZE APPLICATION ON LOAD
+     */
+    window.addEventListener("DOMContentLoaded", () => {
+      switchTelemetry("ecommerce");
+      renderCampaignFilters();
+      renderCaseStudies();
+      calculateROI();
+      lucide.createIcons();
+    });
+  </script>
+</body>
+</html>
